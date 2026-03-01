@@ -1,7 +1,14 @@
 
+const getEnv = (key: string) => {
+  if (typeof import.meta !== 'undefined' && import.meta.env) {
+    return import.meta.env[key];
+  }
+  return process.env[key];
+};
+
 export const cloudinaryConfig = {
-  cloudName: 'dul9xvvap', // Extracted from your Cloudinary URL
-  uploadPreset: 'errands_unsigned' // NOTE: You must create an 'unsigned' preset named 'errands_unsigned' in your Cloudinary settings -> Upload -> Upload presets
+  cloudName: getEnv('VITE_CLOUDINARY_CLOUD_NAME'),
+  uploadPreset: getEnv('VITE_CLOUDINARY_UPLOAD_PRESET') || 'errands_unsigned'
 };
 
 class CloudinaryService {

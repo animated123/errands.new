@@ -38,12 +38,12 @@ const getEnv = (key: string) => {
 };
 
 const firebaseConfig = {
-  apiKey: getEnv('VITE_FIREBASE_API_KEY') || "AIzaSyBSSrRhFZBtK-YRLCt0lfUuvG-zRJKZfLk",
-  authDomain: getEnv('VITE_FIREBASE_AUTH_DOMAIN') || "errands-auth.firebaseapp.com",
-  projectId: getEnv('VITE_FIREBASE_PROJECT_ID') || "errands-auth",
-  storageBucket: getEnv('VITE_FIREBASE_STORAGE_BUCKET') || "errands-auth.firebasestorage.app",
-  messagingSenderId: getEnv('VITE_FIREBASE_MESSAGING_SENDER_ID') || "1020065538549",
-  appId: getEnv('VITE_FIREBASE_APP_ID') || "1:1020065538549:web:71ecd939b7168fa9fa00bc"
+  apiKey: getEnv('VITE_FIREBASE_API_KEY'),
+  authDomain: getEnv('VITE_FIREBASE_AUTH_DOMAIN'),
+  projectId: getEnv('VITE_FIREBASE_PROJECT_ID'),
+  storageBucket: getEnv('VITE_FIREBASE_STORAGE_BUCKET'),
+  messagingSenderId: getEnv('VITE_FIREBASE_MESSAGING_SENDER_ID'),
+  appId: getEnv('VITE_FIREBASE_APP_ID')
 };
 
 if (!firebaseConfig.apiKey || firebaseConfig.apiKey.includes("AIzaSy")) {

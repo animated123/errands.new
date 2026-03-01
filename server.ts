@@ -131,7 +131,7 @@ async function startServer() {
         promises.push(fetch('https://bulksms.talksasa.com/api/v3/sms/send', {
           method: 'POST',
           headers: {
-            'Authorization': `Bearer ${process.env.TALKSASA_TOKEN || '2072|A11X65B6MNAzQOjDkSgzgKv1UX7rLEGdwpLtmTi2d867f151'}`,
+            'Authorization': `Bearer ${process.env.TALKSASA_TOKEN}`,
             'Content-Type': 'application/json',
             'Accept': 'application/json'
           },
@@ -149,7 +149,7 @@ async function startServer() {
         promises.push(fetch('https://api.resend.com/emails', {
           method: 'POST',
           headers: {
-            'Authorization': `Bearer ${process.env.RESEND_API_KEY || 're_99q3YJS3_BZHrbJn1qojdy3os8CWiGU2s'}`,
+            'Authorization': `Bearer ${process.env.RESEND_API_KEY}`,
             'Content-Type': 'application/json'
           },
           body: JSON.stringify({
